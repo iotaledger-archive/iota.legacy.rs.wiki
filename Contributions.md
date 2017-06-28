@@ -7,7 +7,7 @@ Here's a rough outline of how to do a merge, assuming that you're trying to merg
 ```sh
 git fetch iotaledger refs/pull/42/head:tmp-merge
 git checkout tmp-merge
-git rebase master (with -i if we want to squash)
+git rebase master #(with -i if we want to squash)
 git checkout master 
 git rebase tmp-merge
 git push iotaledger master
