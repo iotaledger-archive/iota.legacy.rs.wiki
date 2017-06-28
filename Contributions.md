@@ -13,4 +13,4 @@ git rebase tmp-merge
 git push iotaledger master
 ```
 
-Note that *PRs above 3 commits should be squashed.*
+Note that **PRs above 3 commits should be squashed.**
